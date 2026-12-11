@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/accounts-payable-controls-support",
+        "title": "Accounts payable controls support",
+        "image": "/service-photography/accounts-payable-controls-support.webp"
+      },
+      {
+        "path": "/services/accounts-receivable-operations",
+        "title": "Accounts receivable operations",
+        "image": "/service-photography/accounts-receivable-operations.webp"
+      },
+      {
+        "path": "/services/budget-forecast-coordination",
+        "title": "Budget and forecast coordination",
+        "image": "/service-photography/budget-forecast-coordination.webp"
+      },
+      {
+        "path": "/services/expense-report-management",
+        "title": "Expense Report Review and Validation",
+        "image": "/service-photos/expense-report-management.webp"
+      },
+      {
+        "path": "/services/finance-process-documentation",
+        "title": "Finance process documentation",
+        "image": "/service-photography/finance-process-documentation.webp"
+      },
+      {
+        "path": "/services/audit-trail-management",
+        "title": "Financial Record Traceability",
+        "image": "/service-photos/audit-trail-management.webp"
+      },
+      {
+        "path": "/services/financial-schedule-management",
+        "title": "Financial Schedule Organization",
+        "image": "/service-photos/financial-schedule-management.webp"
+      },
+      {
+        "path": "/services/fixed-asset-accounting",
+        "title": "Fixed Asset Reconciliation Support",
+        "image": "/service-photos/fixed-asset-accounting.webp"
+      },
+      {
+        "path": "/services/finance-evidence-management",
+        "title": "Outstanding Evidence Queue Finance",
+        "image": "/service-photos/finance-evidence-management.webp"
+      },
+      {
+        "path": "/services/payroll-reconciliation",
+        "title": "Payroll Reconciliation Support",
+        "image": "/service-photos/payroll-reconciliation.webp"
+      },
+      {
+        "path": "/services/reconciliation-workflow-support",
+        "title": "Reconciliation workflow support",
+        "image": "/service-photography/reconciliation-workflow-support.webp"
+      },
+      {
+        "path": "/services/finance-review-tracking",
+        "title": "Review Status Tracking in Finance",
+        "image": "/service-photos/finance-review-tracking.webp"
+      },
+      {
+        "path": "/services/tax-provision-support",
+        "title": "Tax Provision Preparation Assistance",
+        "image": "/service-photos/tax-provision-support.webp"
+      },
+      {
+        "path": "/services/virtual-finance-assistant",
+        "title": "Virtual Finance Assistant Services",
+        "image": "/service-photos/virtual-finance-assistant.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/audit-readiness",
+        "title": "Audit Preparation and Support",
+        "image": "/service-photos/audit-readiness.webp"
+      },
+      {
+        "path": "/services/cost-center-analysis",
+        "title": "Cost Center Reporting Assistance",
+        "image": "/service-photos/cost-center-analysis.webp"
+      },
+      {
+        "path": "/services/management-reporting-support",
+        "title": "Management reporting support",
+        "image": "/service-photography/management-reporting-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/cash-visibility-support",
+        "title": "Cash visibility support",
+        "image": "/service-photography/cash-visibility-support.webp"
+      },
+      {
+        "path": "/services/intercompany-reconciliation",
+        "title": "Intercompany Transaction Coordination",
+        "image": "/service-photos/intercompany-reconciliation.webp"
+      },
+      {
+        "path": "/services/month-end-close-coordination",
+        "title": "Month-end close coordination",
+        "image": "/service-photography/month-end-close-coordination.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/financial-close-scheduling",
+        "title": "Close Calendar Management Tools Support",
+        "image": "/service-photos/financial-close-scheduling.webp"
+      }
+    ]
+  }
+]
