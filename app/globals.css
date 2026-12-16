@@ -18,3 +18,6 @@ h2[id],h3[id]{scroll-margin-top:90px}
   .mobile-toc nav{display:grid;gap:.15rem;padding:.2rem 0 .6rem}
   .mobile-toc a{padding:.5rem 0;border-top:1px solid #0001;font-size:.9rem}
 }
+
+/* Leave the description available to screen readers. */
+html:root body main p.ad-photo-caption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
