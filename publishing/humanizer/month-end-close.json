@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "month-end-close",
+  "before_path": "publishing/humanizer/month-end-close.before.md",
+  "before_sha256": "68d9cf1f4202d9cbcc3348cd0048784771a9a68dc50bb5e70cd53f46b5c30d78",
+  "audit_path": "publishing/humanizer/month-end-close.audit.md",
+  "final_path": "publishing/humanizer/month-end-close.md",
+  "final_sha256": "26f86d1076c0f7fb4a8a5f80160c44b6532a05ae645c85dedc530b73c94c0278",
+  "passes": ["humanize", "audit", "final_fix"],
+  "reviewed_sections": [
+    "Month-End Close",
+    "Introduction to Month-End Close",
+    "Key Steps in the Month-End Close Process",
+    "Common Challenges and How to Overcome Them",
+    "Examples of Month-End Closing Entries",
+    "Sample Month-End Closing Entries",
+    "Best Practices for Streamlining Month-End Close",
+    "Role of Offshore Bookkeeping in Month-End Close",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1037,
+    "sentences": 119,
+    "average_sentence_words": 8.71,
+    "estimated_grade": 3.61,
+    "long_sentences": 0
+  }
+}
