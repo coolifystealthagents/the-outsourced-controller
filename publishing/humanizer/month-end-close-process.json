@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "month-end-close-process",
+  "before_path": "publishing/humanizer/month-end-close-process.before.md",
+  "before_sha256": "68d3b76b7bd8919fd1cc063a34f9566b1f78c18336397b337587bc899cc8d62e",
+  "audit_path": "publishing/humanizer/month-end-close-process.audit.md",
+  "final_path": "publishing/humanizer/month-end-close-process.md",
+  "final_sha256": "a99ad4d3d17788218046e442aaa73ac921e0dff5006ce9d2564b0c0c32976bbd",
+  "passes": ["humanize", "audit", "final_fix"],
+  "reviewed_sections": [
+    "Month-End Close Process",
+    "Understanding the Month-End Close Process",
+    "Common Challenges in Month-End Closing",
+    "Step-by-Step Month-End Closing Checklist for Beginners",
+    "Month-End Close Checklist",
+    "Strategies to Streamline and Automate Month-End Close",
+    "Best Practices for Workflow Handoffs During Month-End Close",
+    "Summary and Tools to Support Efficient Closing",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1378,
+    "sentences": 136,
+    "average_sentence_words": 10.13,
+    "estimated_grade": 3.82,
+    "long_sentences": 0
+  }
+}
