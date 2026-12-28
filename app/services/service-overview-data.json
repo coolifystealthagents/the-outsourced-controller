@@ -1,0 +1,75 @@
+{
+  "heading": "The work behind a well-prepared close.",
+  "intro": "Organize reconciliations, reporting inputs, finance records and close schedules around your finance team’s approval procedures.",
+  "directory": "Finance and controller support services",
+  "dirIntro": "Find the recurring work your team needs to assign within a clear scope.",
+  "scopeTitle": "Prepare financial work for review",
+  "scopeIntro": "Agree on the required records, expected output, permissions and decision owner before assigning the work.",
+  "scope": [
+    [
+      "Transaction evidence, reconciliations and close coordination",
+      "Define routine tasks, required inputs and approved communication instructions."
+    ],
+    [
+      "Reporting schedules, budgets and control documentation",
+      "Maintain records, track handoffs and bring exceptions to the named reviewer."
+    ],
+    [
+      "Decisions and approvals",
+      "Accounting judgments, financial sign-off, tax decisions, payments and management commitments remain with authorized finance professionals."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the assignment",
+      "Start with a reconciliation or close-records queue. Agree on volume, priorities and expected output."
+    ],
+    [
+      "Match relevant experience",
+      "Discuss the systems, skills and hours of coverage required for a realistic role."
+    ],
+    [
+      "Set up the handoff",
+      "Confirm approved finance systems, reporting periods and review standards. Agree on an initial representative assignment."
+    ],
+    [
+      "Review and refine",
+      "With your named owner, review supporting evidence, unresolved differences and close tasks before expanding the scope."
+    ]
+  ],
+  "faqIntro": "Clarify the assignment, access and review responsibilities before starting.",
+  "faq": [
+    [
+      "Can we start with a reconciliation or close-records queue?",
+      "Yes. Agree on the expected output, recurring tasks and named reviewer before adding related responsibilities."
+    ],
+    [
+      "Can the assistant work in our existing systems?",
+      "Discuss approved finance systems, reporting periods and review standards during scoping. Your team controls permissions and training."
+    ],
+    [
+      "Who approves the completed work?",
+      "Accounting judgments, financial sign-off, tax decisions, payments and management commitments remain with authorized finance professionals."
+    ],
+    [
+      "What should we prepare for the first consultation?",
+      "Bring a redacted example, expected workload and review criteria. Discuss how to review supporting evidence, unresolved differences and close tasks."
+    ]
+  ],
+  "close": [
+    "Discuss the work you need to hand over.",
+    "Share the recurring tasks, systems, coverage requirements and review process. We can help define a useful starting assignment."
+  ],
+  "heroId": "cta-services-hero-free",
+  "ctaId": "cta-services-closing-free",
+  "directoryId": "",
+  "scopeCtaId": "",
+  "heroLabel": "Contact us",
+  "ctaLabel": "Book a Free Consultation",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Finance professionals reviewing source documents together",
+    "width": 1320,
+    "height": 872
+  }
+}
