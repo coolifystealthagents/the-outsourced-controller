@@ -81,6 +81,9 @@ function Banner({ banner, variant }: { banner: OwnerBanner; variant: 'top' | 'mi
 }
 
 export function OwnerBlogArticle({ article }: { article: OwnerBlog }) {
+  const toc = article.toc.filter(
+    (item) => !/^(reading this guide|sources|references|primary sources)\b/i.test(item.label.trim())
+  );
   return (
     <section className="owner-article-page">
       <style>{`
@@ -175,7 +178,7 @@ export function OwnerBlogArticle({ article }: { article: OwnerBlog }) {
             <details className="owner-mobile-toc">
               <summary>On this page</summary>
               <nav aria-label="On this page mobile">
-                {article.toc.map((item) => (
+                {toc.map((item) => (
                   <a key={item.id} href={'#' + item.id}>
                     {item.label}
                   </a>
@@ -200,7 +203,7 @@ export function OwnerBlogArticle({ article }: { article: OwnerBlog }) {
             <nav className="owner-toc-card" aria-label="On this page">
               <b className="owner-toc-title">On this page</b>
               <div className="owner-toc-nav">
-                {article.toc.map((item) => (
+                {toc.map((item) => (
                   <a key={item.id} href={'#' + item.id}>
                     {item.label}
                   </a>
