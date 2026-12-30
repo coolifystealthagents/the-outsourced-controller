@@ -203,7 +203,7 @@ After the cutoff, record any new items in the next month. Then note the change i
 
 A simple template can get your checklist started fast. You do not need costly software to begin. A spreadsheet with a few clear columns is enough.
 
-Our [free month-end close checklist Excel template](https://theoutsourcedcontroller.com/templates/month-end-close-checklist.xlsx) is ready for your team. Download it, add your accounts, and assign owners.
+Our [free month-end close checklist Excel template](https://theoutsourcedcontroller.com/downloads/month-end-close-checklist.xlsx) is ready for your team. Download it, add your accounts, and assign owners.
 
 A good template should cover the basics. Include a task name, an owner, a due day, and a status column. Add a place for a file link or a short proof note.
 

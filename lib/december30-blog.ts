@@ -456,7 +456,7 @@ export const monthEndCloseChecklistArticle:OwnerBlog={
         },
         {
           "kind": "p",
-          "text": "Our [free month-end close checklist Excel template](https://theoutsourcedcontroller.com/templates/month-end-close-checklist.xlsx) is ready for your team. Download it, add your accounts, and assign owners."
+          "text": "Our [free month-end close checklist Excel template](https://theoutsourcedcontroller.com/downloads/month-end-close-checklist.xlsx) is ready for your team. Download it, add your accounts, and assign owners."
         },
         {
           "kind": "p",

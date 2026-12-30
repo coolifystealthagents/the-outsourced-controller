@@ -6,7 +6,7 @@
   "before_sha256": "a9cf9b3d0de31b6840af4cc30708c7d4de1a1decc305d30c25663b87c1608251",
   "audit_path": "publishing/humanizer/month-end-close-checklist.audit.md",
   "final_path": "publishing/humanizer/month-end-close-checklist.md",
-  "final_sha256": "e7daadea4971a4764cec50d2ce269d967cd9cf116b9d56d8b845a254e46896c3",
+  "final_sha256": "fc17a1e694cbe2d7037025bdef2055eb3cc5f0d9c61d6581d3b8b23cc09abb8d",
   "passes": [
     "humanize",
     "audit",
