@@ -1,0 +1,35 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "month-end-close-checklist",
+  "before_path": "publishing/humanizer/month-end-close-checklist.before.md",
+  "before_sha256": "a9cf9b3d0de31b6840af4cc30708c7d4de1a1decc305d30c25663b87c1608251",
+  "audit_path": "publishing/humanizer/month-end-close-checklist.audit.md",
+  "final_path": "publishing/humanizer/month-end-close-checklist.md",
+  "final_sha256": "fc17a1e694cbe2d7037025bdef2055eb3cc5f0d9c61d6581d3b8b23cc09abb8d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Month-End Close Checklist",
+    "Overview of the Month-End Close Process",
+    "Importance of a Structured Checklist",
+    "Step-by-Step Month-End Close Tasks",
+    "Common Challenges and How to Overcome Them",
+    "Best Practices for Efficient Month-End Close",
+    "Using Templates and Tools to Streamline the Process",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 2313,
+    "sentences": 246,
+    "average_sentence_words": 9.4,
+    "estimated_grade": 3.65,
+    "long_sentences": 0
+  }
+}
