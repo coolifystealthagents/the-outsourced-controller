@@ -1,0 +1,35 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "reconciliation-account-meaning",
+  "before_path": "publishing/humanizer/reconciliation-account-meaning.before.md",
+  "before_sha256": "fbdc2e5ab260e711813eb8d13f7f77383df4b0b0f3780b99076beaa59d076ea4",
+  "audit_path": "publishing/humanizer/reconciliation-account-meaning.audit.md",
+  "final_path": "publishing/humanizer/reconciliation-account-meaning.md",
+  "final_sha256": "c3cb3fe5205af9fa3d16dbc11a58b640e83e1cae432cde5cc207f9c3b4a7792d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Reconciliation Account Meaning",
+    "Definition of Reconciliation Account",
+    "Role of Reconciliation Accounts in Financial Systems",
+    "Types of Reconciliation Accounts",
+    "How Reconciliation Accounts Facilitate Accurate Reporting",
+    "Examples of Reconciliation Account Usage",
+    "Importance in Month-End Close and Auditing",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1131,
+    "sentences": 137,
+    "average_sentence_words": 8.26,
+    "estimated_grade": 3.0,
+    "long_sentences": 0
+  }
+}
